@@ -53,3 +53,6 @@
   "winner": "ALPHA"
 }
 ```
+
+<img width="1867" height="951" alt="image" src="https://github.com/user-attachments/assets/c8d1a5a2-5a01-4ee3-9863-997a4b9d3bff" />
+
