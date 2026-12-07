@@ -32,6 +32,7 @@ Pew Tac Box to wielofunkcyjny moduł (rekwizyt) do rozgrywek airsoftowych (ASG) 
 - Obudowa druk 3D
 
 5. Przykładowy raport wyników (JSON)
+
 {
   "mode": "DOMINATION",
   "alpha_sec": 1020,
